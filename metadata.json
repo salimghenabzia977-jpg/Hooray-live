@@ -1,0 +1,8 @@
+{
+  "name": "Remix KooraLive",
+  "description": "Stream live football matches and sports events in real-time with high quality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

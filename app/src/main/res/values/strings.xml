@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">مباشر سبورت</string>
+    <string name="nav_matches">المباريات</string>
+    <string name="nav_channels">البث المباشر</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="status_live">مباشر</string>
+    <string name="status_upcoming">قادمة</string>
+    <string name="status_finished">انتهت</string>
+    <string name="status_halftime">استراحة</string>
+    <string name="status_postponed">مؤجلة</string>
+
+    <string name="action_watch_live">مشاهدة البث المباشر</string>
+    <string name="action_open_stream">فتح رابط بث</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_refresh">تحديث</string>
+    <string name="action_add_channel">إضافة قناة</string>
+    <string name="action_import_m3u">استيراد M3U</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_play">تشغيل</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_favorite">إضافة للمفضلة</string>
+    <string name="action_unfavorite">إزالة من المفضلة</string>
+    <string name="action_fullscreen">ملء الشاشة</string>
+    <string name="action_exit_fullscreen">إنهاء ملء الشاشة</string>
+    <string name="action_live_edge">عودة للمباشر</string>
+    <string name="action_mute">كتم الصوت</string>
+    <string name="action_unmute">تشغيل الصوت</string>
+    <string name="action_pause">إيقاف مؤقت</string>
+    <string name="action_share">مشاركة</string>
+
+    <string name="filter_all_leagues">الكل</string>
+    <string name="filter_live_only">مباشر الآن</string>
+    <string name="filter_yesterday">أمس</string>
+    <string name="filter_today">اليوم</string>
+    <string name="filter_tomorrow">غداً</string>
+
+    <string name="search_matches_hint">ابحث عن فريق أو بطولة…</string>
+    <string name="search_channels_hint">ابحث في القنوات والروابط…</string>
+
+    <string name="empty_matches_title">لا توجد مباريات في هذا التوقيت</string>
+    <string name="empty_matches_subtitle">جرّب اختيار يوم آخر أو بطولة أخرى لعرض المباريات المتاحة</string>
+    <string name="empty_live_title">لا توجد مباريات مباشرة حالياً</string>
+    <string name="empty_live_subtitle">سيظهر البث والنتائج المباشرة هنا فور انطلاق المباريات</string>
+    <string name="empty_favorites_title">قائمة المفضلة فارغة</string>
+    <string name="empty_favorites_subtitle">أضف مبارياتك وقنواتك المفضلة لمتابعتها بسرعة من هنا</string>
+    <string name="empty_channels_title">لم تتم إضافة قنوات بعد</string>
+    <string name="empty_channels_subtitle">أضف رابط بث HLS أو استورد قائمة M3U مصرح بها لمشاهدة المباريات</string>
+
+    <string name="error_loading_matches">تعذر تحميل بيانات المباريات. تأكد من الاتصال بالإنترنت وأعد المحاولة.</string>
+    <string name="error_stream_playback">تعذر تشغيل هذا البث. تحقق من صحة الرابط أو اتصال الشبكة.</string>
+    <string name="error_invalid_url">يرجى إدخال رابط يبدأ بـ https://</string>
+
+    <string name="tab_events">الأحداث</string>
+    <string name="tab_stats">الإحصائيات</string>
+    <string name="tab_lineups">التشكيلة</string>
+    <string name="tab_fav_matches">المباريات</string>
+    <string name="tab_fav_channels">القنوات</string>
+
+    <string name="channels_hero_title">مشغل البث المباشر</string>
+    <string name="channels_hero_subtitle">شغّل روابط HLS وMP4 المباشرة بجودة متكيفة ودعم الشاشة الكاملة</string>
+    <string name="channels_demo_section">روابط اختبار المشغل (HLS)</string>
+    <string name="channels_saved_section">قنواتي المحفوظة</string>
+    <string name="channels_disclaimer">هذا التطبيق لا يبث محتوى محمي بحقوق النشر. يمكنك إضافة روابط البث المصرح بها أو قوائم M3U الخاصة بك.</string>
+
+    <string name="dialog_add_channel_title">إضافة قناة جديدة</string>
+    <string name="dialog_channel_name">اسم القناة</string>
+    <string name="dialog_channel_url">رابط البث (HTTPS / m3u8 / mp4)</string>
+    <string name="dialog_channel_category">التصنيف (رياضة، أخبار، عام)</string>
+    <string name="dialog_import_m3u_title">استيراد قائمة M3U</string>
+    <string name="dialog_import_m3u_hint">رابط ملف .m3u أو .m3u8 عبر HTTPS</string>
+    <string name="dialog_quick_stream_title">تشغيل رابط مباشر</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_appearance">المظهر</string>
+    <string name="settings_dark_mode">الوضع الليلي الرياضي</string>
+    <string name="settings_dark_mode_desc">واجهة داكنة مريحة للمشاهدة المسائية</string>
+    <string name="settings_auto_refresh">التحديث التلقائي للنتائج</string>
+    <string name="settings_auto_refresh_desc">تحديث المباريات المباشرة كل 30 ثانية</string>
+    <string name="settings_player_section">إعدادات المشغل</string>
+    <string name="settings_auto_play">تشغيل تلقائي عند فتح القناة</string>
+    <string name="settings_keep_screen_on">إبقاء الشاشة مضاءة أثناء البث</string>
+    <string name="settings_data_section">حول البيانات</string>
+    <string name="settings_data_source">النتائج المباشرة عبر بيانات ESPN الرياضية العامة</string>
+    <string name="settings_version_label">الإصدار</string>
+    <string name="cd_team_logo">شعار الفريق</string>
+    <string name="cd_stadium_backdrop">خلفية ملعب كرة قدم</string>
+    <string name="cd_broadcast_banner">شعار استوديو البث المباشر</string>
+    <string name="cd_empty_illustration">رسم كرة قدم</string>
+</resources>
